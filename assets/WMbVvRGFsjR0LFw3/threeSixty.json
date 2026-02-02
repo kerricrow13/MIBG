@@ -1,0 +1,32 @@
+{
+  "version": "3.108.36078.0",
+  "course_id": "5o1h5zqclvq",
+  "title": "MIBG Admission Day",
+  "thumbnail": "story_content/thumbnail.jpg",
+  "scenes": [
+    {
+      "title": "Intro Scene"
+    }
+  ],
+  "slides": [
+    {
+      "id": "6SlhEWGdJbx",
+      "title": "Intro Slide",
+      "scene_index": "1.1"
+    },
+    {
+      "id": "6WmvZBVuXme",
+      "title": "Completion Slide",
+      "scene_index": "1.2"
+    }
+  ],
+  "player": {
+    "name": "unified",
+    "width": 980,
+    "height": 634
+  },
+  "stage": {
+    "width": 960,
+    "height": 540
+  }
+}

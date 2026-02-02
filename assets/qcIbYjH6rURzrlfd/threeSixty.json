@@ -1,0 +1,32 @@
+{
+  "version": "3.108.36078.0",
+  "course_id": "5psOotkSORu",
+  "title": "MIBG Cart",
+  "thumbnail": "story_content/thumbnail.jpg",
+  "scenes": [
+    {
+      "title": "Intro Scene"
+    }
+  ],
+  "slides": [
+    {
+      "id": "6qNj2NnvTbm",
+      "title": "Intro Slide",
+      "scene_index": "1.1"
+    },
+    {
+      "id": "5nPkyum3msX",
+      "title": "Completion Slide",
+      "scene_index": "1.2"
+    }
+  ],
+  "player": {
+    "name": "unified",
+    "width": 468,
+    "height": 561
+  },
+  "stage": {
+    "width": 448,
+    "height": 541
+  }
+}
